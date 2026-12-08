@@ -62,8 +62,10 @@ Ask Claude Code to copy the skill from `/opt/homebrew/share/reclaim/skills/disk-
 ### Claude Code Hook
 
 The hook tells Claude Code to retry through `reclaim` when a command fails with
-"Operation not permitted". Copy `hooks/eperm-disk-access-hint.sh` to
-`~/.claude/hooks/`. Then add it to `~/.claude/settings.json`:
+"Operation not permitted". Ask Claude Code to copy it to `~/.claude/hooks/` from
+`/opt/homebrew/share/reclaim/hooks/eperm-disk-access-hint.sh` or directly from
+GitHub: https://github.com/ikriv/reclaim/blob/main/hooks/eperm-disk-access-hint.sh.
+Then add it to `~/.claude/settings.json`:
 
 ```json
 {
